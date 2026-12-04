@@ -81,6 +81,7 @@ export default async function HomePage() {
         dependencias={(dependencias as Dependencia[]) ?? []}
         userName={userName}
         userEmail={email}
+        nombreEstablecimiento={config.nombre_establecimiento}
       />
     </main>
   );
