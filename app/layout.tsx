@@ -17,6 +17,16 @@ const mono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Registro de visitas",
   description: "Registro de visitas del establecimiento",
+  manifest: "/manifest.webmanifest",
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: "default",
+    title: "Visitas JP2",
+  },
+  icons: {
+    icon: "/icon-192.png",
+    apple: "/icon-192.png",
+  },
 };
 
 export const viewport: Viewport = {
